@@ -67,7 +67,8 @@ function DrillView({
   const editorRef = useRef<EditorLike | null>(null);
   const decoRef = useRef<{ set: (d: unknown[]) => void; clear: () => void } | null>(null);
   const monacoRef = useRef<unknown>(null);
-  const extra = drill.level === "extra";
+  const extra = drill.runs === "local";
+  const deeper = drill.level === "extra";
   const trace = drill.trace;
   const cur = trace[Math.min(step, trace.length - 1)];
   const prevVars = step > 0 ? trace[step - 1].vars : {};
@@ -129,7 +130,8 @@ function DrillView({
         </Link>
         <div className="flex flex-wrap items-center gap-2">
           <h1 className="text-2xl font-semibold tracking-tight">{drill.title}</h1>
-          {extra && <Badge>extra · run locally</Badge>}
+          {deeper && <Badge>extra</Badge>}
+          {extra && <Badge>run locally</Badge>}
           {p.correct && <Badge className="border-emerald-500/50 text-emerald-600">predicted</Badge>}
         </div>
         {drill.why && <p className="text-sm text-muted-foreground"><span className="font-medium text-foreground">Why: </span>{drill.why}</p>}

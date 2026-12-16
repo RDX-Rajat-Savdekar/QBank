@@ -37,6 +37,7 @@ export function PyDrillSection() {
                   <span className="block truncate text-xs text-muted-foreground">{d.tags.join(" · ")}</span>
                 </span>
                 {d.level === "extra" && <Badge>extra</Badge>}
+                {d.runs === "local" && <Badge>run locally</Badge>}
               </Link>
             </li>
           );

@@ -20,6 +20,7 @@ export type Drill = {
   gotcha: string;
   why: string;
   level: "core" | "extra";
+  runs?: "anywhere" | "local";
   code: string;
   expected: string;
   trace: TraceStep[];

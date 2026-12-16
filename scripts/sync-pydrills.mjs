@@ -18,7 +18,11 @@ if (spawnSync("python3", ["--version"]).status !== 0) {
   process.exit(0);
 }
 // export.py exits non-zero if some drills fail verification (they are skipped); still copy what it wrote.
-const r = spawnSync("python3", ["export.py"], { cwd: path.join(repo, "tools"), stdio: "inherit" });
+// Export under Python 3.12 (= Pyodide 0.27) when uv is available, so traces match what the browser runs.
+const useUv = spawnSync("uv", ["--version"]).status === 0;
+const r = useUv
+  ? spawnSync("uv", ["run", "--python", "3.12", "--no-project", "tools/export.py"], { cwd: repo, stdio: "inherit" })
+  : spawnSync("python3", ["export.py"], { cwd: path.join(repo, "tools"), stdio: "inherit" });
 const out = path.join(repo, "dist", "drills.json");
 if (!fs.existsSync(out)) {
   console.error("sync:pydrills: export produced no dist/drills.json");
