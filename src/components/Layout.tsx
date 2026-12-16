@@ -10,6 +10,7 @@ const links = [
   { to: "/questions", label: "Questions" },
   { to: "/companies", label: "Companies" },
   { to: "/types", label: "Types" },
+  { to: "/pydrills", label: "Python Drills" },
   { to: "/articles", label: "Articles" },
   { to: "/contribute", label: "Contribute" },
 ];

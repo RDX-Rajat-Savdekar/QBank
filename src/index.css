@@ -181,3 +181,8 @@ html:not(.dark) .shiki span {
 .lab-resize-handle-y[data-separator][data-active]::after {
   background: var(--ring);
 }
+
+.pydrill-line {
+  background: rgba(250, 204, 21, 0.22);
+  border-left: 3px solid #facc15;
+}

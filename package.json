@@ -16,7 +16,8 @@
     "verify:lc": "node scripts/verify-leetcode-parse.mjs",
     "verify": "npm run verify:filters && npm run verify:practice && npm run verify:paths && npm run verify:lc",
     "enrich:lc": "node scripts/enrich-leetcode.mjs",
-    "anki": "node scripts/export-anki.mjs"
+    "anki": "node scripts/export-anki.mjs",
+    "sync:pydrills": "node scripts/sync-pydrills.mjs"
   },
   "dependencies": {
     "@excalidraw/excalidraw": "^0.18.1",

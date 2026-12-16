@@ -7,6 +7,9 @@ import { CompanyPage } from "./pages/CompanyPage";
 import { Contribute } from "./pages/Contribute";
 import { Home } from "./pages/Home";
 import { Lab } from "./pages/Lab";
+import { PyDrillPage } from "./pages/pydrills/PyDrillPage";
+import { PyDrillSection } from "./pages/pydrills/PyDrillSection";
+import { PyDrills } from "./pages/pydrills/PyDrills";
 import { QuestionPage } from "./pages/QuestionPage";
 import { TypePage } from "./pages/TypePage";
 import { Types } from "./pages/Types";
@@ -26,6 +29,9 @@ export function App() {
           <Route path="type/:id" element={<TypePage />} />
           <Route path="articles" element={<Articles />} />
           <Route path="article/:id" element={<ArticlePage />} />
+          <Route path="pydrills" element={<PyDrills />} />
+          <Route path="pydrills/:section" element={<PyDrillSection />} />
+          <Route path="pydrills/:section/:id" element={<PyDrillPage />} />
           <Route path="contribute" element={<Contribute />} />
           <Route path="paths" element={<Navigate to="/articles" replace />} />
           <Route path="path/:id" element={<Navigate to="/articles" replace />} />
