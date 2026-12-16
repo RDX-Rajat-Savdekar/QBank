@@ -9,6 +9,36 @@ import type { Plugin } from "vite";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 
+// Real index.html copies for /pydrills routes, so shared links (YouTube, LinkedIn) get HTTP 200 and a proper
+// title in link previews instead of the 404.html SPA fallback.
+function writeDrillPages(dist: string, html: string) {
+  const data = path.join(root, "public", "pydrills.json");
+  if (!fs.existsSync(data)) return;
+  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+  const page = (rel: string, title: string, desc: string) => {
+    const dir = path.join(dist, rel);
+    fs.mkdirSync(dir, { recursive: true });
+    const meta =
+      `<meta property="og:title" content="${esc(title)}" />` +
+      `<meta property="og:description" content="${esc(desc)}" />` +
+      `<meta name="description" content="${esc(desc)}" />`;
+    const out = html
+      .replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
+      .replace("</head>", `${meta}</head>`);
+    fs.writeFileSync(path.join(dir, "index.html"), out);
+  };
+  const { sections } = JSON.parse(fs.readFileSync(data, "utf8")) as {
+    sections: { id: string; title: string; blurb: string; drills: { id: string; title: string; gotcha: string }[] }[];
+  };
+  const total = sections.reduce((n, s) => n + s.drills.length, 0);
+  page("pydrills", "Python Drills · QBank",
+    `${total} tiny Python drills for coding interviews (DSA + LLD): predict the output, run it, step through the dry run.`);
+  for (const s of sections) {
+    page(`pydrills/${s.id}`, `${s.title} · Python Drills`, s.blurb || `${s.drills.length} drills`);
+    for (const d of s.drills) page(`pydrills/${s.id}/${d.id}`, `${d.title} · Python Drills`, d.gotcha);
+  }
+}
+
 function spaFallback(): Plugin {
   return {
     name: "spa-404",
@@ -17,6 +47,7 @@ function spaFallback(): Plugin {
       const index = path.join(dist, "index.html");
       if (fs.existsSync(index)) {
         fs.copyFileSync(index, path.join(dist, "404.html"));
+        writeDrillPages(dist, fs.readFileSync(index, "utf8"));
       }
     },
   };
@@ -47,7 +78,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,ico,woff2}"],
-        globIgnores: ["**/assets/*excalidraw*", "**/assets/*monaco*"],
+        globIgnores: ["**/assets/*excalidraw*", "**/assets/*monaco*", "pydrills/**"],
         navigateFallback: "index.html",
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
