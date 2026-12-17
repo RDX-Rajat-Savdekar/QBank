@@ -135,6 +135,17 @@ function DrillView({
           {p.correct && <Badge className="border-emerald-500/50 text-emerald-600">predicted</Badge>}
         </div>
         {drill.why && <p className="text-sm text-muted-foreground"><span className="font-medium text-foreground">Why: </span>{drill.why}</p>}
+        {drill.video && (
+          <a
+            href={`${drill.video.url}?t=${drill.video.t}`}
+            target="_blank"
+            rel="noreferrer"
+            title={drill.video.video}
+            className="inline-flex items-center gap-1.5 rounded-md border border-red-500/40 px-2.5 py-1 text-xs font-medium text-red-600 hover:bg-red-500/10 dark:text-red-400"
+          >
+            ▶ Watch the dry run on YouTube ({Math.floor(drill.video.t / 60)}:{String(drill.video.t % 60).padStart(2, "0")})
+          </a>
+        )}
         <div className="flex flex-wrap gap-1.5">
           {drill.tags.map((t) => (
             <Badge key={t}>{t}</Badge>

@@ -25,6 +25,8 @@ export type Drill = {
   expected: string;
   trace: TraceStep[];
   source: string;
+  /** Set when a published "Python Drill for DSA" video dry-runs this drill: jump straight to its chapter. */
+  video?: { url: string; t: number; video: string };
 };
 
 export type DrillSection = { id: string; title: string; blurb: string; drills: Drill[] };
