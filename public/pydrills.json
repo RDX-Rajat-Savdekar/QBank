@@ -20510,7 +20510,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": ""
       },
@@ -20519,7 +20519,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20528,7 +20528,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20537,7 +20537,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20546,7 +20546,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}",
+        "s": "{'b', 'c', 'a'}",
         "e": "TypeError(\"'set' object is not subscriptable\")"
        },
        "out": "['a', 'b', 'c']\n"
@@ -20556,7 +20556,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n"
       },
@@ -20565,7 +20565,7 @@
        "fn": "<module>",
        "event": "return",
        "vars": {
-        "s": "{'b', 'a', 'c'}"
+        "s": "{'b', 'c', 'a'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n5 a 3\n"
       }
@@ -27489,7 +27489,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "0",
         "best": "2",
         "r": "2",
@@ -27503,7 +27503,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "0",
         "best": "3",
         "r": "2",
@@ -27517,7 +27517,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27531,7 +27531,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27587,7 +27587,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27601,7 +27601,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27615,7 +27615,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27629,7 +27629,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27643,7 +27643,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'a', 'c'}",
+        "seen": "{'c', 'a'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27657,7 +27657,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'a', 'c'}",
+        "seen": "{'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27671,7 +27671,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'a', 'c'}",
+        "seen": "{'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27685,7 +27685,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27699,7 +27699,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27713,7 +27713,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27727,7 +27727,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27783,7 +27783,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27797,7 +27797,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27811,7 +27811,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -27825,7 +27825,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'a', 'c'}",
+        "seen": "{'b', 'c', 'a'}",
         "l": "3",
         "best": "3",
         "r": "6",
