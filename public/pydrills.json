@@ -20510,7 +20510,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": ""
       },
@@ -20519,7 +20519,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20528,7 +20528,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20537,7 +20537,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20546,7 +20546,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}",
+        "s": "{'b', 'a', 'c'}",
         "e": "TypeError(\"'set' object is not subscriptable\")"
        },
        "out": "['a', 'b', 'c']\n"
@@ -20556,7 +20556,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n"
       },
@@ -20565,7 +20565,7 @@
        "fn": "<module>",
        "event": "return",
        "vars": {
-        "s": "{'b', 'c', 'a'}"
+        "s": "{'b', 'a', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n5 a 3\n"
       }
@@ -27489,7 +27489,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "0",
         "best": "2",
         "r": "2",
@@ -27503,7 +27503,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "0",
         "best": "3",
         "r": "2",
@@ -27517,7 +27517,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27531,7 +27531,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27587,7 +27587,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27601,7 +27601,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27615,7 +27615,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27629,7 +27629,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27643,7 +27643,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27657,7 +27657,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27671,7 +27671,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27685,7 +27685,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27699,7 +27699,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27713,7 +27713,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27727,7 +27727,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27783,7 +27783,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27797,7 +27797,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27811,7 +27811,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -27825,7 +27825,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'b', 'c', 'a'}",
+        "seen": "{'b', 'a', 'c'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -127327,7 +127327,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-15.py"
+     "source": "drills/20-dunders/dun-15.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 68,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-16",
@@ -127824,7 +127829,12 @@
        "out": "[0, 10, 20]\nFalse True\n"
       }
      ],
-     "source": "drills/20-dunders/dun-16.py"
+     "source": "drills/20-dunders/dun-16.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 117,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-17",
@@ -128063,7 +128073,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-17.py"
+     "source": "drills/20-dunders/dun-17.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 164,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-18",
@@ -128208,7 +128223,12 @@
        "out": "asked 4\nTrue\nasked 3\nTrue\n"
       }
      ],
-     "source": "drills/20-dunders/dun-18.py"
+     "source": "drills/20-dunders/dun-18.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 212,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-19",
@@ -128911,7 +128931,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-19.py"
+     "source": "drills/20-dunders/dun-19.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 260,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-20",
@@ -129293,7 +129318,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-20.py"
+     "source": "drills/20-dunders/dun-20.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 310,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-21",
@@ -129493,7 +129523,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-21.py"
+     "source": "drills/20-dunders/dun-21.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 359,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-22",
@@ -129671,7 +129706,12 @@
        "out": "V(4, 6)\n"
       }
      ],
-     "source": "drills/20-dunders/dun-22.py"
+     "source": "drills/20-dunders/dun-22.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 410,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-23",
@@ -130003,7 +130043,12 @@
        "out": "ok\n3\n"
       }
      ],
-     "source": "drills/20-dunders/dun-23.py"
+     "source": "drills/20-dunders/dun-23.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 459,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-24",
@@ -130345,7 +130390,12 @@
        "out": "6 -3 3\n"
       }
      ],
-     "source": "drills/20-dunders/dun-24.py"
+     "source": "drills/20-dunders/dun-24.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 506,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-25",
@@ -130493,7 +130543,12 @@
        "out": "enter\nbody\nexit\n"
       }
      ],
-     "source": "drills/20-dunders/dun-25.py"
+     "source": "drills/20-dunders/dun-25.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 554,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-26",
@@ -130890,7 +130945,12 @@
        "out": "True False\n"
       }
      ],
-     "source": "drills/20-dunders/dun-26.py"
+     "source": "drills/20-dunders/dun-26.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 599,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-27",
@@ -131092,7 +131152,12 @@
        "out": "['y', 'x']\n"
       }
      ],
-     "source": "drills/20-dunders/dun-27.py"
+     "source": "drills/20-dunders/dun-27.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 650,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     },
     {
      "id": "dun-28",
@@ -131265,7 +131330,12 @@
        }
       }
      ],
-     "source": "drills/20-dunders/dun-28.py"
+     "source": "drills/20-dunders/dun-28.py",
+     "video": {
+      "url": "https://youtu.be/MGr_1HfNv6I",
+      "t": 697,
+      "video": "Python Drill for DSA \u00b7 27 Dunder Methods II: Dunders: indexing, iteration, operators"
+     }
     }
    ]
   },
