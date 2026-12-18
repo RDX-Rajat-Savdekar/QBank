@@ -20510,7 +20510,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": ""
       },
@@ -20519,7 +20519,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20528,7 +20528,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20537,7 +20537,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20546,7 +20546,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}",
+        "s": "{'a', 'b', 'c'}",
         "e": "TypeError(\"'set' object is not subscriptable\")"
        },
        "out": "['a', 'b', 'c']\n"
@@ -20556,7 +20556,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n"
       },
@@ -20565,7 +20565,7 @@
        "fn": "<module>",
        "event": "return",
        "vars": {
-        "s": "{'c', 'a', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n5 a 3\n"
       }
@@ -27489,7 +27489,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "0",
         "best": "2",
         "r": "2",
@@ -27503,7 +27503,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "0",
         "best": "3",
         "r": "2",
@@ -27517,7 +27517,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27531,7 +27531,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27545,7 +27545,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "0",
         "best": "3",
         "r": "3",
@@ -27559,7 +27559,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27573,7 +27573,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27587,7 +27587,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27601,7 +27601,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "3",
@@ -27615,7 +27615,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27629,7 +27629,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27643,7 +27643,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "1",
         "best": "3",
         "r": "4",
@@ -27657,7 +27657,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27671,7 +27671,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a'}",
+        "seen": "{'a', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27685,7 +27685,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27699,7 +27699,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "2",
         "best": "3",
         "r": "4",
@@ -27713,7 +27713,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27727,7 +27727,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "2",
         "best": "3",
         "r": "5",
@@ -27783,7 +27783,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27797,7 +27797,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "3",
         "best": "3",
         "r": "5",
@@ -27811,7 +27811,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -27825,7 +27825,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'a', 'b'}",
+        "seen": "{'a', 'b', 'c'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -27839,7 +27839,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "3",
         "best": "3",
         "r": "6",
@@ -27853,7 +27853,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "4",
         "best": "3",
         "r": "6",
@@ -27867,7 +27867,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "4",
         "best": "3",
         "r": "6",
@@ -27923,7 +27923,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "5",
         "best": "3",
         "r": "6",
@@ -27937,7 +27937,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "5",
         "best": "3",
         "r": "6",
@@ -27951,7 +27951,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "5",
         "best": "3",
         "r": "7",
@@ -27965,7 +27965,7 @@
        "event": "line",
        "vars": {
         "s": "'abcabcbb'",
-        "seen": "{'c', 'b'}",
+        "seen": "{'b', 'c'}",
         "l": "5",
         "best": "3",
         "r": "7",
@@ -119731,7 +119731,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-01.py"
+     "source": "drills/19-classes/cls-01.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 69,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-02",
@@ -119911,7 +119916,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-02.py"
+     "source": "drills/19-classes/cls-02.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 110,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-03",
@@ -120027,7 +120037,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-03.py"
+     "source": "drills/19-classes/cls-03.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 156,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-04",
@@ -120212,7 +120227,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-04.py"
+     "source": "drills/19-classes/cls-04.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 200,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-05",
@@ -120377,7 +120397,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-05.py"
+     "source": "drills/19-classes/cls-05.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 245,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-06",
@@ -120506,7 +120531,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-06.py"
+     "source": "drills/19-classes/cls-06.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 291,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-07",
@@ -120657,7 +120687,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-07.py"
+     "source": "drills/19-classes/cls-07.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 339,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-08",
@@ -120813,7 +120848,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-08.py"
+     "source": "drills/19-classes/cls-08.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 383,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-09",
@@ -120948,7 +120988,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-09.py"
+     "source": "drills/19-classes/cls-09.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 426,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-10",
@@ -121173,7 +121218,12 @@
        "out": "2 0\n"
       }
      ],
-     "source": "drills/19-classes/cls-10.py"
+     "source": "drills/19-classes/cls-10.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 476,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-11",
@@ -121340,7 +121390,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-11.py"
+     "source": "drills/19-classes/cls-11.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 525,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-12",
@@ -121469,7 +121524,12 @@
        "out": "5\n5\n"
       }
      ],
-     "source": "drills/19-classes/cls-12.py"
+     "source": "drills/19-classes/cls-12.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 570,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-13",
@@ -121666,7 +121726,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-13.py"
+     "source": "drills/19-classes/cls-13.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 614,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-14",
@@ -121831,7 +121896,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-14.py"
+     "source": "drills/19-classes/cls-14.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 661,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-15",
@@ -121946,7 +122016,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-15.py"
+     "source": "drills/19-classes/cls-15.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 707,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-16",
@@ -122085,7 +122160,12 @@
        "out": "NameError name 'n' is not defined\n"
       }
      ],
-     "source": "drills/19-classes/cls-16.py"
+     "source": "drills/19-classes/cls-16.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 748,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-17",
@@ -122211,7 +122291,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-17.py"
+     "source": "drills/19-classes/cls-17.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 799,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-18",
@@ -122361,7 +122446,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-18.py"
+     "source": "drills/19-classes/cls-18.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 837,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-19",
@@ -122463,7 +122553,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-19.py"
+     "source": "drills/19-classes/cls-19.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 884,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-20",
@@ -122646,7 +122741,12 @@
        "out": "AttributeError 'Node' object has no attribute 'next'\nAttributeError 'NoneType' object has no attribute 'val'\n"
       }
      ],
-     "source": "drills/19-classes/cls-20.py"
+     "source": "drills/19-classes/cls-20.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 926,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-21",
@@ -122749,7 +122849,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-21.py"
+     "source": "drills/19-classes/cls-21.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 972,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-22",
@@ -122890,7 +122995,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-22.py"
+     "source": "drills/19-classes/cls-22.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 1018,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-23",
@@ -122983,7 +123093,12 @@
        "out": "5 function\ntype int\nA\n"
       }
      ],
-     "source": "drills/19-classes/cls-23.py"
+     "source": "drills/19-classes/cls-23.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 1068,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-24",
@@ -123231,7 +123346,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-24.py"
+     "source": "drills/19-classes/cls-24.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 1118,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     },
     {
      "id": "cls-25",
@@ -123534,7 +123654,12 @@
        }
       }
      ],
-     "source": "drills/19-classes/cls-25.py"
+     "source": "drills/19-classes/cls-25.py",
+     "video": {
+      "url": "https://youtu.be/uH-YcPu6Gzg",
+      "t": 1164,
+      "video": "Python Drill for DSA \u00b7 25 Classes: Classes, attributes and methods"
+     }
     }
    ]
   },
