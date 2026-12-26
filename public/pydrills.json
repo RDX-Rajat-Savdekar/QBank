@@ -20510,7 +20510,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": ""
       },
@@ -20519,7 +20519,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20528,7 +20528,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20537,7 +20537,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\n"
       },
@@ -20546,7 +20546,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}",
+        "s": "{'a', 'b', 'c'}",
         "e": "TypeError(\"'set' object is not subscriptable\")"
        },
        "out": "['a', 'b', 'c']\n"
@@ -20556,7 +20556,7 @@
        "fn": "<module>",
        "event": "line",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n"
       },
@@ -20565,7 +20565,7 @@
        "fn": "<module>",
        "event": "return",
        "vars": {
-        "s": "{'a', 'c', 'b'}"
+        "s": "{'a', 'b', 'c'}"
        },
        "out": "['a', 'b', 'c']\nTypeError 'set' object is not subscriptable\n5 a 3\n"
       }
