@@ -73,13 +73,6 @@ export function rubricForQuestion(q: Question) {
   return rubrics.find((r) => r.id === "live-checklist") ?? rubrics[0];
 }
 
-const noteFiles = import.meta.glob("../../data/companies/*.md", {
-  query: "?raw",
-  eager: true,
-  import: "default",
-}) as Record<string, string>;
-
 export function companyNotes(slug: string) {
-  const entry = Object.entries(noteFiles).find(([path]) => path.endsWith(`/${slug}.md`));
-  return entry?.[1] ?? "";
+  return companyBySlug(slug)?.notes ?? "";
 }

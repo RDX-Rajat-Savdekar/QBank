@@ -1,4 +1,5 @@
 name: Palo Alto Networks
+draft: true
 aliases: [palo-alto, panw]
 levels: []
 loop: [onsite]

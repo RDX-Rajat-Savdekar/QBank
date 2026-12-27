@@ -169,6 +169,8 @@ const companies = defineCollection({
   pattern: "companies/*.yaml",
   schema: s.object({
     name: s.string(),
+    // Not confirmed for publishing: kept out of the built site.
+    draft: s.boolean().default(false),
     aliases: s.array(s.string()).default([]),
     levels: s.array(s.string()).default([]),
     loop: s.array(s.string()).default([]),

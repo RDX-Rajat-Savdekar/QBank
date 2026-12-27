@@ -178,7 +178,7 @@ Same Amazon OA often appears under 4–6 friend folders plus `claude/PROBLEM_BAN
 | `F moveworks/` | Moveworks | Jaccard / most-unique-characters OA (same as bank A4) |
 | `F paolo alto/` | Palo Alto Networks | LLD refactor, cyclic-ring debug, rate limiter + AI design review |
 | `c3/` | C3.ai | Daily inventory DSA, industrial predictive-maintenance HLD, intro behavioral |
-| `S K/` | Unconfirmed | Most-active-cookie take-home + pair-programming journal. Recruiter: Alexander Concas-Rivas. Problem is the well-known Quantium-style cookie CLI. Confirm company name before publishing. |
+| `S K/` | Unconfirmed | Most-active-cookie take-home + pair-programming journal. Problem is the well-known Quantium-style cookie CLI. Confirm company name before publishing. |
 | `not sure/` | Mixed / unknown | 4 HackerRank DSA, Decision Gate dup, FDE case study, LC 1970, CommerceIQ R2 |
 | `Rajat_notes.md` | Amazon-first | Loop structure, LP sample Qs, coding ritual, Glassdoor-style process writeups |
 | `extras/` | Amazon + Google + Abridge/Coderbyte | Research PDFs, Discord banks, rubrics, Reddit FTC reports — see Phase 0b |

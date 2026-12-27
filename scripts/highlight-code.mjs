@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHighlighter } from "shiki";
@@ -35,7 +35,26 @@ function highlight(code, language) {
   });
 }
 
-const prepared = questions.map((q) => {
+const companyPages = companies.map(({ draft, ...c }) => {
+  const slug = (c.notes_md || "").replace(/\.md$/, "") || c.name.toLowerCase().replace(/\s+/g, "-");
+  return { ...c, slug, draft };
+});
+const draftSlugs = new Set(companyPages.filter((c) => c.draft).map((c) => c.slug));
+const publishedCompanies = companyPages
+  .filter((c) => !c.draft)
+  .map(({ draft: _draft, ...c }) => {
+    const notes = join(root, "data/companies", `${c.slug}.md`);
+    return { ...c, notes: existsSync(notes) ? readFileSync(notes, "utf8") : "" };
+  });
+
+// A question seen only at draft companies is left out. One also seen elsewhere
+// stays, without the draft company.
+const published = questions
+  .filter((q) => !q.occurrences?.length || q.occurrences.some((o) => !draftSlugs.has(o.company)))
+  .map((q) => ({ ...q, occurrences: (q.occurrences || []).filter((o) => !draftSlugs.has(o.company)) }));
+const publishedIds = new Set(published.map((q) => q.id));
+
+const prepared = published.map((q) => {
   const companySlugs = [
     ...new Set((q.occurrences || []).map((o) => o.company).filter(Boolean)),
   ];
@@ -54,6 +73,7 @@ const prepared = questions.map((q) => {
   const { sources: _sources, ...rest } = q;
   return {
     ...rest,
+    related: (q.related || []).filter((id) => publishedIds.has(id)),
     occurrences: (q.occurrences || []).map(({ notes: _n, ...o }) => o),
     companySlugs,
     hasSolution,
@@ -69,15 +89,12 @@ function dump(name, data) {
 }
 
 dump("questions.json", prepared);
-dump(
-  "companies.json",
-  companies.map((c) => ({
-    ...c,
-    slug: (c.notes_md || "").replace(/\.md$/, "") || c.name.toLowerCase().replace(/\s+/g, "-"),
-  })),
-);
+dump("companies.json", publishedCompanies);
 dump("types.json", types);
 dump("rubrics.json", rubrics);
-dump("paths.json", paths);
+dump(
+  "paths.json",
+  paths.map((p) => ({ ...p, steps: p.steps.filter((step) => publishedIds.has(step.question)) })),
+);
 dump("articles.json", articles);
 console.log(`highlighted ${prepared.filter((q) => q.solution?.codeHtml).length} code blocks`);
