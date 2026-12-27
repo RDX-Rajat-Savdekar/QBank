@@ -47,10 +47,11 @@ const publishedCompanies = companyPages
     return { ...c, notes: existsSync(notes) ? readFileSync(notes, "utf8") : "" };
   });
 
-// A question seen only at draft companies is left out. One also seen elsewhere
-// stays, without the draft company.
+// A question seen at a draft company is left out, unless a named published company
+// also asked it. Then it stays, without the draft company.
+const seenAt = (q, test) => (q.occurrences || []).some((o) => test(o.company));
 const published = questions
-  .filter((q) => !q.occurrences?.length || q.occurrences.some((o) => !draftSlugs.has(o.company)))
+  .filter((q) => !seenAt(q, (c) => draftSlugs.has(c)) || seenAt(q, (c) => c && c !== "unknown" && !draftSlugs.has(c)))
   .map((q) => ({ ...q, occurrences: (q.occurrences || []).filter((o) => !draftSlugs.has(o.company)) }));
 const publishedIds = new Set(published.map((q) => q.id));
 
