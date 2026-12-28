@@ -1,0 +1,1 @@
+import{j as t,c as n}from"./index-B0lRIsJ_.js";function d({className:e,...r}){return t.jsx("span",{className:n("inline-flex items-center rounded-[6px] border border-border bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground",e),...r})}export{d as B};
