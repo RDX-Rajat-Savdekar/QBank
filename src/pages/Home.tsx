@@ -25,20 +25,17 @@ export function Home() {
   );
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="space-y-2">
-          <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
-            Bank
-          </p>
-          <h1 className="text-3xl font-semibold tracking-tight">Questions</h1>
-          <p className="text-sm text-muted-foreground">
-            Browse and expand. Practice happens in the lab.
+        <div className="space-y-1">
+          <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">Questions</h1>
+          <p className="text-[13px] text-muted-foreground">
+            Browse by company, type and difficulty. Practice happens in the lab.
           </p>
         </div>
         <Link
           to={params.toString() ? `/?${params.toString()}` : "/"}
-          className="inline-flex h-9 items-center rounded-full bg-primary px-4 text-sm font-medium text-primary-foreground hover:opacity-90"
+          className="inline-flex h-8 items-center rounded-[6px] bg-primary px-3 text-[12px] font-medium text-primary-foreground transition-colors hover:bg-white"
         >
           Open in Lab
         </Link>

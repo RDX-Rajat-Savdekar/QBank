@@ -3,10 +3,10 @@ import { companies, questions } from "@/lib/content";
 
 export function Companies() {
   return (
-    <div className="space-y-4">
-      <header className="space-y-2">
-        <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">Index</p>
-        <h1 className="text-3xl font-semibold tracking-tight">Companies</h1>
+    <div className="space-y-6">
+      <header className="space-y-1">
+        <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">Companies</h1>
+        <p className="text-[13px] text-muted-foreground">How each company interviews.</p>
       </header>
       <ul className="grid gap-3 sm:grid-cols-2">
         {companies.map((c) => {
@@ -15,10 +15,10 @@ export function Companies() {
             <li key={c.slug}>
               <Link
                 to={`/company/${c.slug}`}
-                className="block rounded-lg border border-border/80 bg-card p-4 transition-colors hover:border-border hover:bg-accent/50"
+                className="block rounded-[14px] border border-border bg-card p-4 transition-colors hover:border-[var(--accent-border)] hover:bg-[var(--surface-hover)]/40"
               >
-                <div className="font-medium">{c.name}</div>
-                <div className="text-xs text-muted-foreground">{n} questions</div>
+                <div className="font-medium text-card-foreground">{c.name}</div>
+                <div className="mt-0.5 text-xs text-muted-foreground">{n} questions</div>
               </Link>
             </li>
           );

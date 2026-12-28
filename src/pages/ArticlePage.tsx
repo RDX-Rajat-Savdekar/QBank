@@ -38,23 +38,36 @@ export function ArticlePage() {
         className="prose-article text-[15px] leading-7"
         dangerouslySetInnerHTML={{ __html: article.content }}
       />
-      {article.file && (
-        <div className="space-y-2">
-          <a
-            href={`${import.meta.env.BASE_URL}${article.file.replace(/^\//, "")}`}
-            className="text-sm underline underline-offset-2"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Open PDF
-          </a>
-          <iframe
-            title={article.title}
-            src={`${import.meta.env.BASE_URL}${article.file.replace(/^\//, "")}`}
-            className="h-[80vh] w-full rounded-md border border-border bg-card"
-          />
-        </div>
-      )}
+      {article.file && (() => {
+        const pdfUrl = `${import.meta.env.BASE_URL}${article.file.replace(/^\//, "")}`;
+        return (
+          <div className="space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs text-muted-foreground">{article.file.split("/").pop()}</span>
+              <a
+                href={pdfUrl}
+                className="inline-flex h-8 items-center rounded-[6px] border border-border bg-card px-3 text-xs font-medium text-card-foreground transition-colors hover:bg-[var(--surface-hover)]"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Open PDF
+              </a>
+            </div>
+            <object
+              data={`${pdfUrl}#view=FitH`}
+              type="application/pdf"
+              aria-label={article.title}
+              className="h-[80vh] w-full rounded-[14px] border border-border bg-[var(--surface-sunken)]"
+            >
+              <iframe
+                title={article.title}
+                src={`${pdfUrl}#view=FitH`}
+                className="h-[80vh] w-full rounded-[14px] border-0 bg-[var(--surface-sunken)]"
+              />
+            </object>
+          </div>
+        );
+      })()}
     </article>
   );
 }

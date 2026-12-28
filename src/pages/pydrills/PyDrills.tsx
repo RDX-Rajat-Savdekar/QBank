@@ -11,12 +11,10 @@ export function PyDrills() {
   const total = data?.sections.reduce((a, s) => a + s.drills.length, 0) ?? 0;
   return (
     <div className="space-y-6">
-      <header className="space-y-2">
-        <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">Practice</p>
-        <h1 className="text-3xl font-semibold tracking-tight">Python Drills</h1>
-        <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
-          An exhaustive Python review for interviews. Each drill is tiny code plus a tiny input plus a dry run: predict the
-          output, run it, then step through it line by line. Companion to the "Python Drill for DSA" YouTube playlist.
+      <header className="space-y-1">
+        <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">Python Drills</h1>
+        <p className="max-w-2xl text-[13px] leading-relaxed text-muted-foreground">
+          Predict the output of tiny snippets, run them, then step through the dry run.
         </p>
       </header>
       {!data ? (
@@ -35,10 +33,10 @@ export function PyDrills() {
                 <li key={s.id}>
                   <Link
                     to={`/pydrills/${s.id}`}
-                    className="block h-full rounded-lg border border-border/80 bg-card p-4 transition-colors hover:border-border hover:bg-accent/50"
+                    className="block h-full rounded-[14px] border border-border bg-card p-4 transition-colors hover:border-[var(--accent-border)] hover:bg-[var(--surface-hover)]/40"
                   >
-                    <div className="font-medium">{sectionLabel(s)}</div>
-                    {s.blurb && <p className="mt-1 line-clamp-3 text-xs text-muted-foreground">{s.blurb}</p>}
+                    <div className="font-medium text-card-foreground">{sectionLabel(s)}</div>
+                    {s.blurb && <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{s.blurb}</p>}
                     <div className="mt-3 flex items-center justify-between text-xs text-muted-foreground">
                       <span>{s.drills.length} drills</span>
                       <span>
@@ -46,7 +44,7 @@ export function PyDrills() {
                       </span>
                     </div>
                     <div className="mt-1.5 h-1 overflow-hidden rounded-full bg-muted">
-                      <div className="h-full bg-primary" style={{ width: `${(seen / s.drills.length) * 100}%` }} />
+                      <div className="h-full bg-[var(--select)]" style={{ width: `${(seen / s.drills.length) * 100}%` }} />
                     </div>
                   </Link>
                 </li>

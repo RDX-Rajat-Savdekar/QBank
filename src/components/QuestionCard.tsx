@@ -131,10 +131,10 @@ export function QuestionCard({ q, defaultOpen = false }: { q: Question; defaultO
     <Collapsible.Root
       open={open}
       onOpenChange={setOpen}
-      className="rounded-lg border border-border/80 bg-card transition-colors hover:border-border"
+      className="rounded-[14px] border border-border bg-card transition-colors hover:border-[var(--accent-border)]/70"
     >
       <Collapsible.Trigger className="flex w-full items-start gap-3 p-4 text-left">
-        <ChevronRight className={`mt-0.5 size-4 shrink-0 transition-transform ${open ? "rotate-90" : ""}`} />
+        <ChevronRight className={`mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform ${open ? "rotate-90 text-[var(--select)]" : ""}`} />
         <div className="min-w-0 flex-1 space-y-2">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-medium leading-snug">
