@@ -11,15 +11,15 @@ export function QuestionPage() {
     return <p className="text-sm text-muted-foreground">Question not found.</p>;
   }
   return (
-    <article className="space-y-4">
-      <div className="flex flex-wrap gap-3 text-sm text-muted-foreground">
-        <Link to="/questions" className="hover:underline">
+    <article className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <Link to="/questions" className="text-xs text-muted-foreground hover:text-foreground">
           ← All questions
         </Link>
         <OpenInLabLink id={q.id} />
       </div>
       <header className="space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight">{q.title}</h1>
+        <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">{q.title}</h1>
         <div className="flex flex-wrap gap-1.5">
           <Badge>{q.type}</Badge>
           <Badge>{q.difficulty}</Badge>

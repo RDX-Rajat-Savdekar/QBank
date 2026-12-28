@@ -158,7 +158,7 @@ function DrillView({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="text-xs text-muted-foreground">Code (editable)</span>
             <div className="flex items-center gap-1">
-              <Button size="sm" variant="outline" disabled={extra || running} onClick={() => void run()} title={extra ? "Needs local Python (threads etc.)" : undefined}>
+              <Button size="sm" variant="default" disabled={extra || running} onClick={() => void run()} title={extra ? "Needs local Python (threads etc.)" : undefined}>
                 {running ? "Running…" : pyodideStatus() === "loading" ? "Loading Python…" : "Run ▶"}
               </Button>
               <Button
@@ -173,7 +173,7 @@ function DrillView({
               </Button>
             </div>
           </div>
-          <div className="overflow-hidden rounded-md border border-border">
+          <div className="overflow-hidden rounded-[14px] border border-border">
             <Suspense fallback={<p className="p-3 text-xs text-muted-foreground">Loading editor…</p>}>
               <Monaco
                 height="20rem"
@@ -191,14 +191,14 @@ function DrillView({
           </div>
           {extra && <p className="text-xs text-muted-foreground">This drill needs a real interpreter (threads, processes, ...). Run it locally; the dry run below still works.</p>}
           {!extra && (
-            <pre className="min-h-16 max-h-48 overflow-auto rounded-md bg-[#0d1117] p-2 font-mono text-[12px] text-zinc-200">
+            <pre className="min-h-16 max-h-48 overflow-auto rounded-[14px] border border-border bg-[var(--surface-sunken)] p-3 font-mono text-[12px] text-foreground">
               {!showOut ? (
-                <span className="text-zinc-500">Output hidden: predict it first, then press Check.</span>
+                <span className="text-muted-foreground">Output hidden: predict it first, then press Check.</span>
               ) : lines.length === 0 ? (
-                <span className="text-zinc-500">Press Run to execute.</span>
+                <span className="text-muted-foreground">Press Run to execute.</span>
               ) : (
                 lines.map((l, i) => (
-                  <span key={i} className={l.kind === "err" ? "text-red-400" : l.kind === "ok" ? "text-emerald-400" : l.kind === "meta" ? "text-zinc-500" : ""}>
+                  <span key={i} className={l.kind === "err" ? "text-red-400" : l.kind === "ok" ? "text-emerald-400" : l.kind === "meta" ? "text-muted-foreground" : ""}>
                     {l.text}
                     {"\n"}
                   </span>
@@ -209,7 +209,7 @@ function DrillView({
         </section>
 
         <section className="min-w-0 space-y-4">
-          <div className="space-y-2 rounded-lg border border-border/80 bg-card p-3">
+          <div className="space-y-3 rounded-[14px] border border-border bg-card p-4">
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-medium">Predict the output</h2>
               <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -261,7 +261,7 @@ function DrillView({
             )}
           </div>
 
-          <div className="space-y-2 rounded-lg border border-border/80 bg-card p-3">
+          <div className="space-y-3 rounded-[14px] border border-border bg-card p-4">
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-medium">Step through</h2>
               <Button
@@ -311,8 +311,8 @@ function DrillView({
                   </tbody>
                 </table>
                 <p className="text-xs text-muted-foreground">stdout so far</p>
-                <pre className="min-h-8 overflow-auto rounded-md bg-[#0d1117] p-2 font-mono text-[12px] text-zinc-200">
-                  {!showOut ? <span className="text-zinc-500">hidden until you check your prediction</span> : cur.out || <span className="text-zinc-500">(nothing yet)</span>}
+                <pre className="min-h-8 overflow-auto rounded-[6px] border border-border bg-[var(--surface-sunken)] p-2 font-mono text-[12px] text-foreground">
+                  {!showOut ? <span className="text-muted-foreground">hidden until you check your prediction</span> : cur.out || <span className="text-muted-foreground">(nothing yet)</span>}
                 </pre>
                 {predict && !showOut && <p className="text-[11px] text-muted-foreground">The dry run shows variables only; stdout stays hidden in predict mode.</p>}
               </div>
@@ -321,7 +321,7 @@ function DrillView({
         </section>
       </div>
 
-      <div className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-3 text-sm">
+      <div className="rounded-[14px] border border-amber-500/35 bg-amber-500/10 p-3.5 text-[13px]">
         <span className="font-medium">Gotcha: </span>
         {drill.gotcha}
       </div>

@@ -15,20 +15,24 @@ export function TypePage() {
   const labTo = followup ? "/?followup=1" : `/?type=${id}`;
   return (
     <div className="space-y-6">
-      <header>
-        <h1 className="text-2xl font-semibold tracking-tight">{type.title}</h1>
-        <div
-          className="prose-qbank mt-3 text-sm leading-relaxed"
-          dangerouslySetInnerHTML={{ __html: type.content }}
-        />
+      <header className="flex flex-wrap items-start justify-between gap-4">
+        <div className="space-y-1.5">
+          <Link to="/types" className="text-xs text-muted-foreground hover:text-foreground">← Question types</Link>
+          <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">{type.title}</h1>
+          <div
+            className="prose-qbank mt-2 max-w-2xl text-[13px] leading-relaxed text-muted-foreground"
+            dangerouslySetInnerHTML={{ __html: type.content }}
+          />
+        </div>
+        <Link
+          to={labTo}
+          className="inline-flex h-8 items-center rounded-[6px] bg-primary px-3 text-[12px] font-medium text-primary-foreground transition-colors hover:bg-white"
+        >
+          Open in Lab
+        </Link>
       </header>
       <section className="space-y-3">
-        <h2 className="text-lg font-medium">
-          Questions{" "}
-          <Link to={labTo} className="text-sm font-normal text-muted-foreground underline">
-            open in lab
-          </Link>
-        </h2>
+        <h2 className="text-base font-semibold text-card-foreground">Questions ({qs.length})</h2>
         {qs.map((q) => (
           <QuestionCard key={q.id} q={q} />
         ))}

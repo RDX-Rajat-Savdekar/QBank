@@ -18,15 +18,15 @@ export function PyDrillSection() {
         <h1 className="text-3xl font-semibold tracking-tight">{sectionLabel(s)}</h1>
         {s.blurb && <p className="max-w-2xl whitespace-pre-line text-sm text-muted-foreground">{s.blurb}</p>}
       </header>
-      <ul className="divide-y divide-border/70 rounded-lg border border-border/80 bg-card">
+      <ul className="divide-y divide-border overflow-hidden rounded-[14px] border border-border bg-card">
         {s.drills.map((d) => {
           const p = progress[d.id] || {};
           return (
             <li key={d.id}>
-              <Link to={`/pydrills/${s.id}/${d.id}`} className="flex items-center gap-3 px-4 py-3 hover:bg-accent/50">
+              <Link to={`/pydrills/${s.id}/${d.id}`} className="flex items-center gap-3 px-4 py-3 transition-colors hover:bg-[var(--surface-hover)]/50">
                 <span
                   className={`flex size-5 shrink-0 items-center justify-center rounded-full border text-[10px] ${
-                    p.correct ? "border-emerald-500 bg-emerald-500 text-white" : p.seen ? "border-emerald-500/60 text-emerald-500" : "border-border"
+                    p.correct ? "border-[var(--accent-border)] bg-accent text-[var(--select)]" : p.seen ? "border-[var(--accent-border)]/60 text-[var(--select)]" : "border-border"
                   }`}
                   title={p.correct ? "Predicted correctly" : p.seen ? "Seen" : "Not started"}
                 >

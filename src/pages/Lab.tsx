@@ -119,39 +119,58 @@ export function Lab() {
 
   if (!desktop) {
     return (
-      <div className="flex h-full flex-col items-start justify-center gap-3 p-6">
-        <p className="text-sm text-muted-foreground">
+      <div className="flex h-full flex-col items-start justify-center gap-4 p-6">
+        <p className="max-w-sm text-[13px] text-muted-foreground">
           Lab is a desktop split view. Open the question page on a smaller screen.
         </p>
-        {q ? (
-          <Link to={`/q/${q.id}`} className="text-sm underline">
-            {q.title}
-          </Link>
-        ) : (
-          <Link to="/" className="text-sm underline">
-            All questions
-          </Link>
-        )}
+        <Link
+          to={q ? `/q/${q.id}` : "/questions"}
+          className="inline-flex h-8 items-center rounded-[6px] bg-primary px-3 text-[12px] font-medium text-primary-foreground hover:bg-white"
+        >
+          {q ? q.title : "All questions"}
+        </Link>
       </div>
     );
   }
 
   return (
-    <div className="lab-shell flex">
-      <div className="flex shrink-0 items-center justify-between gap-2 border-b border-border/80 bg-card/40 px-3 py-1.5 text-[11px] text-muted-foreground">
-        <div className="flex items-center gap-1.5">
-          {!sidebarOpen && (
-            <Button type="button" size="sm" variant="outline" onClick={() => sidebarPanel.current?.expand()}>
-              Questions
-            </Button>
-          )}
-          {!scratchOpen && (
-            <Button type="button" size="sm" variant="outline" onClick={() => scratchPanel.current?.expand()}>
-              Scratch
-            </Button>
-          )}
+    <div className="lab-shell flex bg-background">
+      <div className="flex h-[34px] shrink-0 items-center justify-between gap-2 border-b border-border bg-[var(--bar)] px-3 text-[11px] text-muted-foreground">
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            onClick={() => {
+              const p = sidebarPanel.current;
+              if (!p) return;
+              if (p.isCollapsed()) p.expand();
+              else p.collapse();
+            }}
+            className={`rounded-[6px] border px-2 py-0.5 text-[11px] transition-colors ${
+              sidebarOpen
+                ? "border-[var(--accent-border)] bg-accent text-accent-foreground"
+                : "border-transparent text-muted-foreground hover:bg-[var(--surface-hover)] hover:text-card-foreground"
+            }`}
+          >
+            Questions
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              const p = scratchPanel.current;
+              if (!p) return;
+              if (p.isCollapsed()) p.expand();
+              else p.collapse();
+            }}
+            className={`rounded-[6px] border px-2 py-0.5 text-[11px] transition-colors ${
+              scratchOpen
+                ? "border-[var(--accent-border)] bg-accent text-accent-foreground"
+                : "border-transparent text-muted-foreground hover:bg-[var(--surface-hover)] hover:text-card-foreground"
+            }`}
+          >
+            Scratch
+          </button>
         </div>
-        <span>⌘Enter run · ⌘S save scratch · ⌘\ toggle scratch</span>
+        <span className="font-mono text-[10px] tracking-tight opacity-75">⌘Enter run · ⌘S save · ⌘\ scratch</span>
       </div>
       <Group
         id="qbank-lab"

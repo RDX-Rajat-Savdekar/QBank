@@ -7,13 +7,10 @@ const formUrl = import.meta.env.VITE_INTAKE_FORM_URL as string | undefined;
 export function Contribute() {
   const published = formUrl && formUrl.startsWith("http");
   return (
-    <div className="space-y-10">
-      <header className="space-y-2">
-        <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
-          Intake
-        </p>
-        <h1 className="text-3xl font-semibold tracking-tight">Contribute</h1>
-        <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
+    <div className="space-y-8">
+      <header className="space-y-1.5">
+        <h1 className="text-2xl font-semibold tracking-tight text-card-foreground">Contribute</h1>
+        <p className="max-w-xl text-[13px] leading-relaxed text-muted-foreground">
           Text only or screenshots only are both fine. Every metadata field is optional. If you
           would rather extract yourself, the base prompt is below.
         </p>
@@ -23,10 +20,10 @@ export function Contribute() {
         <iframe
           title="QBank intake form"
           src={formUrl}
-          className="h-[40rem] w-full rounded-lg border border-border bg-card"
+          className="h-[40rem] w-full rounded-[14px] border border-border bg-card"
         />
       ) : (
-        <div className="rounded-lg border border-border bg-card px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+        <div className="rounded-[14px] border border-border bg-card px-4 py-3 text-[13px] leading-relaxed text-muted-foreground">
           The Google Form is not published yet. Paste a prompt or screenshot into an LLM with the
           extract prompt below, then send the YAML.
         </div>
