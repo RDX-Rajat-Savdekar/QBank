@@ -4,8 +4,8 @@
   "description": "Filterable interview question bank",
   "start_url": "/QBank/",
   "display": "standalone",
-  "background_color": "#12110f",
-  "theme_color": "#12110f",
+  "background_color": "#161616",
+  "theme_color": "#161616",
   "lang": "en",
   "scope": "/QBank/",
   "icons": [
