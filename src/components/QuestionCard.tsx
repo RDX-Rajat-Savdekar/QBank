@@ -1,15 +1,16 @@
 import * as Collapsible from "@radix-ui/react-collapsible";
 import { ChevronRight } from "lucide-react";
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { Link } from "react-router-dom";
 import { rubricForQuestion, type Question } from "@/lib/content";
-import { CodeEditor } from "./CodeEditor";
 import { ComplexityText } from "./ComplexityText";
-import { DiagramPanel } from "./DiagramPanel";
 import { OpenInLabLink } from "./OpenInLabLink";
 import { PracticeLog } from "./PracticeLog";
 import { RubricSidebar } from "./RubricSidebar";
 import { Badge } from "./ui/badge";
+
+const CodeEditor = lazy(() => import("./CodeEditor").then((m) => ({ default: m.CodeEditor })));
+const DiagramPanel = lazy(() => import("./DiagramPanel").then((m) => ({ default: m.DiagramPanel })));
 
 export function QuestionBody({
   q,
@@ -101,10 +102,14 @@ export function QuestionBody({
           <pre className="overflow-x-auto rounded-md bg-muted p-3 text-xs">{sol.code}</pre>
         ) : null}
         {sol?.diagram ? (
-          <DiagramPanel code={sol.diagram} whiteboard={q.type === "hld" || q.type === "lld"} />
+          <Suspense fallback={<p className="text-xs text-muted-foreground">Loading diagram…</p>}>
+            <DiagramPanel code={sol.diagram} whiteboard={q.type === "hld" || q.type === "lld"} />
+          </Suspense>
         ) : null}
         {(q.type === "dsa" || q.type === "debug" || q.type === "lld") && !hideEditor && (
-          <CodeEditor language={sol?.code_language || "python"} starter={q.starter || sol?.code} />
+          <Suspense fallback={<p className="text-xs text-muted-foreground">Loading editor…</p>}>
+            <CodeEditor language={sol?.code_language || "python"} starter={q.starter || sol?.code} />
+          </Suspense>
         )}
         {sol?.pitfalls?.length ? (
           <ul className="list-disc pl-5 text-muted-foreground">
